@@ -1,0 +1,158 @@
+@import "modern-normalize";
+
+:root {
+    line-height: 1.5;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+figure,
+p,
+li,
+ul {
+    margin: 0;
+}
+
+li[role="list"],
+ul[role="list"] {
+    list-style: none;
+    padding-inline: 0;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5 {
+    font-size: inherit;
+    font-weight: inherit;
+}
+
+:root {
+    --white: hsl(0, 0%, 100%);
+    --bg-color: hsl(30, 54%, 90%);
+    --light-gray: hsl(30, 18%, 87%);
+    --header-color: hsl(14, 45%, 36%);
+    --text-color: hsl(30, 10%, 34%);
+    --dark-gray: hsl(24, 5%, 18%);
+    --rose: hsl(332, 51%, 32%);
+    --rose-50: hsl(330, 100%, 98%);
+}
+
+/*  */
+html {
+    font-family: "Outfit", sans-serif;
+    line-height: normal;
+    color: var(--text-color);
+}
+
+body {
+    background-color: var(--bg-color);
+    padding: 40px 20px;
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+hr {
+    margin-top: 30px;
+    border-top: 1px var(--light-gray);
+}
+
+ul,
+ol {
+    margin-top: 10px;
+    padding-left: 20px;
+
+    li {
+        margin-bottom: 10px;
+        line-height: 1.5;
+    }
+}
+
+.card__recipe {
+    max-width: 740px;
+    background-color: var(--white);
+    padding: 35px;
+    border-radius: 25px;
+
+    img {
+        width: 100%;
+        object-fit: cover;
+        border-radius: 10px;
+    }
+}
+
+.card__title {
+    font-family: "Young Serif", serif;
+    margin-top: 35px;
+    font-size: 40px;
+    text-transform: capitalize;
+    color: var(--dark-gray);
+}
+
+
+
+.card__preparation {
+    background-color: var(--rose-50);
+    padding: 20px;
+    width: 650px;
+    height: 185px;
+    border-radius: 15px;
+    margin-top: 25px;
+
+}
+
+li::marker {
+    color: var(--rose);
+    margin-left: 15px;
+
+}
+
+ol li::marker {
+    font-weight: 700;
+    padding-right: 15px;
+}
+
+.card__preparation-title {
+    color: var(--rose);
+    font-weight: 600;
+    font-size: 20px;
+}
+
+.card__subtitle {
+    margin-top: 30px;
+    font-family: "Young Serif", serif;
+    color: var(--header-color);
+    font-size: 25px;
+}
+
+.nutrition__desc {
+    margin: 15px 0 15px 0px;
+}
+
+.nutrition-section {
+    width: 100%;
+
+    td {
+        padding: 10px;
+        border-bottom: 1px solid var(--light-gray);
+    }
+
+}
+
+.nutrition-section tr:last-child td {
+    border-bottom: none;
+}
+
+.value {
+    color: var(--header-color);
+    font-weight: 700;
+}
